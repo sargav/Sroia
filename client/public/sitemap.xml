@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  מפת האתר לגוגל (Sitemap) - רשימת הדפים שרוצים שיופיעו בחיפוש.
+  כשמוסיפים דף חדש ב-App.jsx, צריך להוסיף אותו גם כאן.
+  דפי תשלום ותודה לא נכנסים לכאן בכוונה (אין סיבה שיופיעו בחיפוש).
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://sroia.co.il/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://sroia.co.il/projects</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sroia.co.il/courses</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sroia.co.il/application</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sroia.co.il/guid-to-builder</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sroia.co.il/benefit</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sroia.co.il/contact</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sroia.co.il/accessibility</loc>
+    <priority>0.3</priority>
+  </url>
+</urlset>

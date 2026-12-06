@@ -1,0 +1,6 @@
+# הוראות למנועי חיפוש: מותר לסרוק את כל האתר, חוץ מדפי תוצאת תשלום ותודה
+User-agent: *
+Disallow: /payment-result
+Disallow: /thank-you
+
+Sitemap: https://sroia.co.il/sitemap.xml
